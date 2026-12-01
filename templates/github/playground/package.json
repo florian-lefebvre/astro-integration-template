@@ -11,14 +11,14 @@
 		"astro": "astro"
 	},
 	"dependencies": {
-		"@tailwindcss/vite": "4.3.3",
-		"astro": "7.4.4",
+		"@tailwindcss/vite": "4.3.5",
+		"astro": "7.4.13",
 		"package-name": "workspace:*",
-		"tailwindcss": "4.3.3"
+		"tailwindcss": "4.3.5"
 	},
 	"devDependencies": {
 		"@astrojs/check": "0.9.12",
-		"@types/node": "26.6.6",
+		"@types/node": "26.6.11",
 		"typescript": "6.0.3"
 	}
 }
